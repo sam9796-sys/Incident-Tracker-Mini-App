@@ -11,10 +11,10 @@
       "static/chunks/main-app.js",
       "static/chunks/app/page.js"
     ],
-    "/incidents/new/page": [
+    "/incidents/[id]/page": [
       "static/chunks/webpack.js",
       "static/chunks/main-app.js",
-      "static/chunks/app/incidents/new/page.js"
+      "static/chunks/app/incidents/[id]/page.js"
     ],
     "/_not-found/page": [
       "static/chunks/webpack.js",

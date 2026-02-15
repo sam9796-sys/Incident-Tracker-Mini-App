@@ -12,9 +12,7 @@ npm install
 # Create DB and tables (uses SQLite, file: prisma/dev.db)
 npx prisma generate
 npx prisma db push
-# Seed ~200 records (optional)
 npm run db:seed
-# Start API (default port 4000)
 npm run dev
 ```
 
@@ -23,8 +21,6 @@ npm run dev
 ```bash
 cd frontend
 npm install
-# Set API URL if backend is not on localhost:4000
-# echo "NEXT_PUBLIC_API_URL=http://localhost:4000" > .env.local
 npm run dev
 ```
 
@@ -52,6 +48,4 @@ Validation: title/service required; severity in SEV1–SEV4; status in OPEN, MIT
 
 - Auth (e.g. JWT) and scope incidents by team/user.
 - Real-time updates (WebSockets or SSE) when status changes.
-- Audit log for incident updates.
-- E2E tests (Playwright) and more API tests.
 - Rate limiting and request logging on the API.
